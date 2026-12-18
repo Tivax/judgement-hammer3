@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["GTG", "NMN", " R "],
+  "key": {
+    "G": "minecraft:gold_block",
+    "T": "minecraft:nether_star",
+    "N": "minecraft:netherite_ingot",
+    "M": "minecraft:mace",
+    "R": "minecraft:breeze_rod"
+  },
+  "result": { "id": "judgement_hammer:judgement_hammer", "count": 1 }
+}

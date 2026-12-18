@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "judgement_hammer",
+  "version": "${version}",
+  "name": "Judgement Hammer",
+  "description": "A mace with a verdict. Right-click a player to mark them as Judged.",
+  "authors": ["You"],
+  "license": "MIT",
+  "icon": "assets/judgement_hammer/icon.png",
+  "environment": "*",
+  "entrypoints": { "main": ["com.judgementhammer.JudgementHammerMod"] },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

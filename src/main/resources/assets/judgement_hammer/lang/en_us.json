@@ -1,0 +1,5 @@
+{
+  "item.judgement_hammer.judgement_hammer": "Judgement Hammer",
+  "death.attack.judged": "%1$s was judged by %2$s",
+  "death.attack.judged.item": "%1$s was judged by %2$s"
+}

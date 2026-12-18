@@ -1,0 +1,5 @@
+{
+  "item.mace.smash_air":          { "replace": true, "sounds": [ "judgement_hammer:hammer_hit" ] },
+  "item.mace.smash_ground":       { "replace": true, "sounds": [ "judgement_hammer:hammer_hit" ] },
+  "item.mace.smash_ground_heavy": { "replace": true, "sounds": [ "judgement_hammer:hammer_hit" ] }
+}

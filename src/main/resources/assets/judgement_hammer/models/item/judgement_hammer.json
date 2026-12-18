@@ -1,0 +1,1555 @@
+{
+ "parent": "minecraft:item/handheld",
+ "gui_light": "front",
+ "textures": {
+  "obsidian": "judgement_hammer:item/hammer_obsidian",
+  "obsidian_dark": "judgement_hammer:item/hammer_obsidian_dark",
+  "rune_center": "judgement_hammer:item/hammer_rune_center",
+  "rune_slab": "judgement_hammer:item/hammer_rune_slab",
+  "rune_shaft": "judgement_hammer:item/hammer_rune_shaft",
+  "rune_pommel": "judgement_hammer:item/hammer_rune_pommel",
+  "particle": "judgement_hammer:item/hammer_obsidian"
+ },
+ "elements": [
+  {
+   "name": "shaft",
+   "from": [
+    6.7,
+    -3,
+    6.7
+   ],
+   "to": [
+    9.3,
+    18.2,
+    9.3
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": -45
+   },
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      2.6,
+      16
+     ],
+     "texture": "#obsidian"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      2.6,
+      16
+     ],
+     "texture": "#obsidian"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      2.6,
+      16
+     ],
+     "texture": "#obsidian"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      2.6,
+      16
+     ],
+     "texture": "#obsidian"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      2.6,
+      2.6
+     ],
+     "texture": "#obsidian"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      2.6,
+      2.6
+     ],
+     "texture": "#obsidian"
+    }
+   }
+  },
+  {
+   "name": "rune",
+   "from": [
+    6.7,
+    -2.5,
+    9.33
+   ],
+   "to": [
+    9.3,
+    17.7,
+    9.33
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": -45
+   },
+   "light_emission": 15,
+   "faces": {
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rune_shaft"
+    }
+   }
+  },
+  {
+   "name": "rune",
+   "from": [
+    6.7,
+    -2.5,
+    6.67
+   ],
+   "to": [
+    9.3,
+    17.7,
+    6.67
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": -45
+   },
+   "light_emission": 15,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rune_shaft"
+    }
+   }
+  },
+  {
+   "name": "rune",
+   "from": [
+    9.33,
+    -2.5,
+    6.7
+   ],
+   "to": [
+    9.33,
+    17.7,
+    9.3
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": -45
+   },
+   "light_emission": 15,
+   "faces": {
+    "east": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rune_shaft"
+    }
+   }
+  },
+  {
+   "name": "rune",
+   "from": [
+    6.67,
+    -2.5,
+    6.7
+   ],
+   "to": [
+    6.67,
+    17.7,
+    9.3
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": -45
+   },
+   "light_emission": 15,
+   "faces": {
+    "west": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rune_shaft"
+    }
+   }
+  },
+  {
+   "name": "neck",
+   "from": [
+    6.2,
+    18.2,
+    6.2
+   ],
+   "to": [
+    9.8,
+    19.8,
+    9.8
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": -45
+   },
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      3.6,
+      1.6
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      3.6,
+      1.6
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      3.6,
+      1.6
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      3.6,
+      1.6
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      3.6,
+      3.6
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      3.6,
+      3.6
+     ],
+     "texture": "#obsidian_dark"
+    }
+   }
+  },
+  {
+   "name": "head_center",
+   "from": [
+    4.5,
+    19.6,
+    4.2
+   ],
+   "to": [
+    11.5,
+    28.4,
+    11.8
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": -45
+   },
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      7.0,
+      8.8
+     ],
+     "texture": "#obsidian"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      7.0,
+      8.8
+     ],
+     "texture": "#obsidian"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      7.6,
+      8.8
+     ],
+     "texture": "#obsidian"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      7.6,
+      8.8
+     ],
+     "texture": "#obsidian"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      7.0,
+      7.6
+     ],
+     "texture": "#obsidian"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      7.0,
+      7.6
+     ],
+     "texture": "#obsidian"
+    }
+   }
+  },
+  {
+   "name": "head_left",
+   "from": [
+    1.0,
+    20.0,
+    4.6
+   ],
+   "to": [
+    4.5,
+    28.0,
+    11.4
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": -45
+   },
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      3.5,
+      8.0
+     ],
+     "texture": "#obsidian"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      3.5,
+      8.0
+     ],
+     "texture": "#obsidian"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      6.8,
+      8.0
+     ],
+     "texture": "#obsidian"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      6.8,
+      8.0
+     ],
+     "texture": "#obsidian"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      3.5,
+      6.8
+     ],
+     "texture": "#obsidian"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      3.5,
+      6.8
+     ],
+     "texture": "#obsidian"
+    }
+   }
+  },
+  {
+   "name": "head_right",
+   "from": [
+    11.5,
+    20.0,
+    4.6
+   ],
+   "to": [
+    15.0,
+    28.0,
+    11.4
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": -45
+   },
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      3.5,
+      8.0
+     ],
+     "texture": "#obsidian"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      3.5,
+      8.0
+     ],
+     "texture": "#obsidian"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      6.8,
+      8.0
+     ],
+     "texture": "#obsidian"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      6.8,
+      8.0
+     ],
+     "texture": "#obsidian"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      3.5,
+      6.8
+     ],
+     "texture": "#obsidian"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      3.5,
+      6.8
+     ],
+     "texture": "#obsidian"
+    }
+   }
+  },
+  {
+   "name": "seam_l",
+   "from": [
+    4.35,
+    19.4,
+    4.0
+   ],
+   "to": [
+    4.65,
+    28.6,
+    12.0
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": -45
+   },
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0.5,
+      9.2
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0.5,
+      9.2
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      8.0,
+      9.2
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      8.0,
+      9.2
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      0.5,
+      8.0
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0.5,
+      8.0
+     ],
+     "texture": "#obsidian_dark"
+    }
+   }
+  },
+  {
+   "name": "seam_r",
+   "from": [
+    11.35,
+    19.4,
+    4.0
+   ],
+   "to": [
+    11.65,
+    28.6,
+    12.0
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": -45
+   },
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0.5,
+      9.2
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0.5,
+      9.2
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      8.0,
+      9.2
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      8.0,
+      9.2
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      0.5,
+      8.0
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0.5,
+      8.0
+     ],
+     "texture": "#obsidian_dark"
+    }
+   }
+  },
+  {
+   "name": "head_nub",
+   "from": [
+    6.5,
+    28.4,
+    6.0
+   ],
+   "to": [
+    9.5,
+    30.4,
+    10.0
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": -45
+   },
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      3.0,
+      2.0
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      3.0,
+      2.0
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      4.0,
+      2.0
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      4.0,
+      2.0
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      3.0,
+      4.0
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      3.0,
+      4.0
+     ],
+     "texture": "#obsidian_dark"
+    }
+   }
+  },
+  {
+   "name": "rune",
+   "from": [
+    4.5,
+    19.6,
+    11.83
+   ],
+   "to": [
+    11.5,
+    28.4,
+    11.83
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": -45
+   },
+   "light_emission": 15,
+   "faces": {
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rune_center"
+    }
+   }
+  },
+  {
+   "name": "rune",
+   "from": [
+    4.5,
+    19.6,
+    4.17
+   ],
+   "to": [
+    11.5,
+    28.4,
+    4.17
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": -45
+   },
+   "light_emission": 15,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rune_center"
+    }
+   }
+  },
+  {
+   "name": "rune",
+   "from": [
+    1.0,
+    20.0,
+    11.43
+   ],
+   "to": [
+    4.5,
+    28.0,
+    11.43
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": -45
+   },
+   "light_emission": 15,
+   "faces": {
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rune_slab"
+    }
+   }
+  },
+  {
+   "name": "rune",
+   "from": [
+    1.0,
+    20.0,
+    4.57
+   ],
+   "to": [
+    4.5,
+    28.0,
+    4.57
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": -45
+   },
+   "light_emission": 15,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rune_slab"
+    }
+   }
+  },
+  {
+   "name": "rune",
+   "from": [
+    11.5,
+    20.0,
+    11.43
+   ],
+   "to": [
+    15.0,
+    28.0,
+    11.43
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": -45
+   },
+   "light_emission": 15,
+   "faces": {
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rune_slab"
+    }
+   }
+  },
+  {
+   "name": "rune",
+   "from": [
+    11.5,
+    20.0,
+    4.57
+   ],
+   "to": [
+    15.0,
+    28.0,
+    4.57
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": -45
+   },
+   "light_emission": 15,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rune_slab"
+    }
+   }
+  },
+  {
+   "name": "rune",
+   "from": [
+    0.97,
+    20.0,
+    4.6
+   ],
+   "to": [
+    0.97,
+    28.0,
+    11.4
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": -45
+   },
+   "light_emission": 15,
+   "faces": {
+    "west": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rune_center"
+    }
+   }
+  },
+  {
+   "name": "rune",
+   "from": [
+    15.03,
+    20.0,
+    4.6
+   ],
+   "to": [
+    15.03,
+    28.0,
+    11.4
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": -45
+   },
+   "light_emission": 15,
+   "faces": {
+    "east": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rune_center"
+    }
+   }
+  },
+  {
+   "name": "pommel",
+   "from": [
+    6.0,
+    -6.2,
+    6.0
+   ],
+   "to": [
+    10.0,
+    -3.0,
+    10.0
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": -45
+   },
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      4.0,
+      3.2
+     ],
+     "texture": "#obsidian"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      4.0,
+      3.2
+     ],
+     "texture": "#obsidian"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      4.0,
+      3.2
+     ],
+     "texture": "#obsidian"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      4.0,
+      3.2
+     ],
+     "texture": "#obsidian"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      4.0,
+      4.0
+     ],
+     "texture": "#obsidian"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      4.0,
+      4.0
+     ],
+     "texture": "#obsidian"
+    }
+   }
+  },
+  {
+   "name": "pommel_top",
+   "from": [
+    6.7,
+    -3.0,
+    6.7
+   ],
+   "to": [
+    9.3,
+    -2.2,
+    9.3
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": -45
+   },
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      2.6,
+      0.8
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      2.6,
+      0.8
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      2.6,
+      0.8
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      2.6,
+      0.8
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      2.6,
+      2.6
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      2.6,
+      2.6
+     ],
+     "texture": "#obsidian_dark"
+    }
+   }
+  },
+  {
+   "name": "pommel_bottom",
+   "from": [
+    6.7,
+    -7.0,
+    6.7
+   ],
+   "to": [
+    9.3,
+    -6.2,
+    9.3
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": -45
+   },
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      2.6,
+      0.8
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      2.6,
+      0.8
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      2.6,
+      0.8
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      2.6,
+      0.8
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      2.6,
+      2.6
+     ],
+     "texture": "#obsidian_dark"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      2.6,
+      2.6
+     ],
+     "texture": "#obsidian_dark"
+    }
+   }
+  },
+  {
+   "name": "rune",
+   "from": [
+    6,
+    -6,
+    10.03
+   ],
+   "to": [
+    10,
+    -3.2,
+    10.03
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": -45
+   },
+   "light_emission": 15,
+   "faces": {
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rune_pommel"
+    }
+   }
+  },
+  {
+   "name": "rune",
+   "from": [
+    6,
+    -6,
+    5.97
+   ],
+   "to": [
+    10,
+    -3.2,
+    5.97
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": -45
+   },
+   "light_emission": 15,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rune_pommel"
+    }
+   }
+  },
+  {
+   "name": "rune",
+   "from": [
+    10.03,
+    -6,
+    6
+   ],
+   "to": [
+    10.03,
+    -3.2,
+    10
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": -45
+   },
+   "light_emission": 15,
+   "faces": {
+    "east": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rune_pommel"
+    }
+   }
+  },
+  {
+   "name": "rune",
+   "from": [
+    5.97,
+    -6,
+    6
+   ],
+   "to": [
+    5.97,
+    -3.2,
+    10
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": -45
+   },
+   "light_emission": 15,
+   "faces": {
+    "west": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rune_pommel"
+    }
+   }
+  }
+ ],
+ "display": {
+  "thirdperson_righthand": {
+   "rotation": [
+    0,
+    -90,
+    55
+   ],
+   "translation": [
+    0,
+    4,
+    0.5
+   ],
+   "scale": [
+    0.62,
+    0.62,
+    0.62
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    0,
+    90,
+    -55
+   ],
+   "translation": [
+    0,
+    4,
+    0.5
+   ],
+   "scale": [
+    0.62,
+    0.62,
+    0.62
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    -90,
+    25
+   ],
+   "translation": [
+    1.13,
+    3.2,
+    1.13
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    0,
+    90,
+    -25
+   ],
+   "translation": [
+    1.13,
+    3.2,
+    1.13
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "gui": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "ground": {
+   "rotation": [
+    0,
+    2,
+    0
+   ],
+   "translation": [
+    0,
+    2,
+    0
+   ],
+   "scale": [
+    0.32,
+    0.32,
+    0.32
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    0.42,
+    0.42,
+    0.42
+   ]
+  },
+  "head": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "translation": [
+    0,
+    13,
+    7
+   ],
+   "scale": [
+    0.6,
+    0.6,
+    0.6
+   ]
+  }
+ }
+}
